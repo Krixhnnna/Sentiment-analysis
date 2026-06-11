@@ -35,7 +35,7 @@ Sentiment-analysis/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/AdilShamim8/Sentiment-analysis.git
+   git clone https://github.com/Krixhnnna/Sentiment-analysis.git
    cd Sentiment-analysis
 ```
 
@@ -74,4 +74,4 @@ This project is licensed under the [MIT License](LICENSE), allowing for open col
 
 ---
 
-Crafted with precision and a passion for innovation by **Adil Shamim**.
+Crafted with precision and a passion for innovation by **Krishna**.
